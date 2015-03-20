@@ -1,7 +1,7 @@
-==Introduction==
+== Introduction ==
 We propose to make an 1-Dimensional Inverted Pendulum which is a pendulum having its mass above its pivot point. An inverted pendulum is inherently unstable, and must be actively balanced by moving the pivot point horizontally as part of a feedback system.
 
-==Problem Statement==
+== Problem Statement ==
 The problem involves a cart, able to move backwards and forwards, and a pendulum, hinged to the cart at the bottom of its length such that the pendulum can move in the same plane as the cart, shown below. That is, the pendulum mounted on the cart is free to fall along the cart's axis of motion. The system is to be controlled so that the pendulum remains balanced and upright, and is resistant to a step disturbance.
  
  
